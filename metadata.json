@@ -1,0 +1,6 @@
+{
+  "name": "NUTS_KING PRO",
+  "description": "Premium international virtual-chip poker platform featuring Texas Hold'em, Omaha, tournaments, clubs, and 6-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

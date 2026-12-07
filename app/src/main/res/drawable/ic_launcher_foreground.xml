@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle dark medallion behind emblem -->
+    <path
+        android:fillColor="#16233A"
+        android:pathData="M54,23A31,31 0 1,1 53.99,23Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="1.6"
+        android:strokeColor="#D4AF37"
+        android:pathData="M54,24.5A29.5,29.5 0 1,1 53.99,24.5Z" />
+
+    <!-- Royal Crown above Spade (within 66dp center safe zone: 21..87) -->
+    <path
+        android:pathData="M36,44L39,33L46.5,39.5L54,29.5L61.5,39.5L69,33L72,44Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="36"
+                android:startY="29.5"
+                android:endX="72"
+                android:endY="44"
+                android:type="linear">
+                <item android:color="#FCE08B" android:offset="0.0" />
+                <item android:color="#D4A437" android:offset="0.5" />
+                <item android:color="#9C6F17" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crown base bar -->
+    <path
+        android:fillColor="#E5B94B"
+        android:pathData="M36,45.5h36v2.8h-36z" />
+
+    <!-- Ace Spade Crest -->
+    <path
+        android:pathData="M54,50C47.5,56.5 39,62.2 39,69.2C39,73.8 42.6,77 47,77C49.6,77 51.8,75.7 53,73.8L50.8,80.5H57.2L55,73.8C56.2,75.7 58.4,77 61,77C65.4,77 69,73.8 69,69.2C69,62.2 60.5,56.5 54,50Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="39"
+                android:startY="50"
+                android:endX="69"
+                android:endY="80.5"
+                android:type="linear">
+                <item android:color="#FFF0B8" android:offset="0.0" />
+                <item android:color="#E0B145" android:offset="0.55" />
+                <item android:color="#A67619" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
